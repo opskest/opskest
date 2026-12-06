@@ -10,7 +10,7 @@ require (
 	github.com/prometheus-community/pro-bing v0.9.1
 	github.com/tidwall/gjson v1.20.2
 	golang.org/x/sys v0.50.0
-	modernc.org/sqlite v1.62.0
+	modernc.org/sqlite v1.64.0
 )
 
 require (
